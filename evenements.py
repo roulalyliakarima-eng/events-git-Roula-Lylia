@@ -1,0 +1,1 @@
+print("Plateform Evenements Universitaires - v1.0")
