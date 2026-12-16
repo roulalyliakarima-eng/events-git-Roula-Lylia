@@ -1,1 +1,1 @@
-print("Plateform Evenements Universitaires - v1.1 (Mise a jour accueil)")
+print("Plateform Evenements Universitaires - v2.0 (Accueil + Filtrage)")
